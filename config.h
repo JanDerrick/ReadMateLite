@@ -27,5 +27,5 @@
 
 // ---- 4. Wi-Fi ----------------------------------------------------------
 #define HOTSPOT_PASSWORD "november08"    // <-- REQUIRED: choose 8 or more characters
-#define HOME_WIFI_NAME "ReadMeLite"      // optional: leave empty to use only the hotspot
+#define HOME_WIFI_NAME ""      // optional: leave empty to use only the hotspot
 #define HOME_WIFI_PASSWORD ""  // 2.4 GHz networks only
